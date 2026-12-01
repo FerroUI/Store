@@ -198,11 +198,11 @@ test("rejects oversized streaming bodies without trusting Content-Length", async
     /too large/,
   );
 });
-test("all four starter manifests conform to the shared contract", async () => {
+test("every starter manifest conforms to the shared contract", async () => {
   const list = JSON.parse(
     await readFile(new URL("../catalog/apps.json", import.meta.url)),
   );
-  assert.equal(list.length, 4);
+  assert.equal(list.length, 10);
   for (const e of list)
     assert.equal(
       validateManifest(

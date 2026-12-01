@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "todo",
+  "name": "To Do",
+  "summary": "One calm list for the day ahead.",
+  "description": "Plan My Day, keep lists and steps, set due dates, reminders and repeats, and pick up where you left off. A task manager built with FerroUI's declarative Rust builders in the WinUI 3 theme.",
+  "category": "Productivity",
+  "author": "FerroUI",
+  "icon": "icon.svg",
+  "accent": "#8FB4F0",
+  "launch": {
+    "url": "./",
+    "mode": "embed"
+  },
+  "screenshots": [
+    {
+      "url": "https://ferroui.com/Store/media/todo.png",
+      "alt": "The My Day list in To Do with four tasks"
+    }
+  ],
+  "videos": [],
+  "tags": [
+    "Tasks",
+    "Lists",
+    "Reminders"
+  ],
+  "source": "https://github.com/FerroUI/ToDo"
+}

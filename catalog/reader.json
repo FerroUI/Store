@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "reader",
+  "name": "Reader",
+  "summary": "All your feeds, one quiet page.",
+  "description": "Subscribe to the sites you follow, sort them into folders and read everything in one place, with expanded reading and keyboard navigation. A feed reader in declarative rsx! views.",
+  "category": "News",
+  "author": "FerroUI",
+  "icon": "icon.svg",
+  "accent": "#F5C26B",
+  "launch": {
+    "url": "./",
+    "mode": "embed"
+  },
+  "screenshots": [
+    {
+      "url": "https://ferroui.com/Store/media/reader.png",
+      "alt": "Reader showing subscriptions and the latest items of several feeds"
+    }
+  ],
+  "videos": [],
+  "tags": [
+    "Feeds",
+    "RSS",
+    "Reading"
+  ],
+  "source": "https://github.com/FerroUI/Reader"
+}

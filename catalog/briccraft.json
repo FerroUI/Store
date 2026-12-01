@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "briccraft",
+  "name": "BricCraft",
+  "summary": "Small bricks. Endless possibilities.",
+  "description": "Build brick worlds on meadows, mountains, deserts and coasts, travel across streamed terrain and bring your builds to life. A construction sandbox with FerroUI controls over Skia GPU shaders.",
+  "category": "Games",
+  "author": "FerroUI",
+  "icon": "favicon.svg",
+  "accent": "#F5B455",
+  "launch": {
+    "url": "./",
+    "mode": "tab"
+  },
+  "screenshots": [
+    {
+      "url": "https://ferroui.com/Store/media/briccraft.png",
+      "alt": "A brick-built island with a lighthouse and houses in BricCraft"
+    }
+  ],
+  "videos": [],
+  "tags": [
+    "Sandbox",
+    "Building",
+    "3D"
+  ],
+  "source": "https://github.com/wieslawsoltes/BricCraft"
+}

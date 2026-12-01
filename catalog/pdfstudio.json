@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "pdfstudio",
+  "name": "Pdf Studio",
+  "summary": "Every PDF, ready to sign.",
+  "description": "Scan pages, edit and annotate PDFs, prepare forms and sign them in one Fluent workspace. Built with FerroUI, its WinUI theme and reusable Rust imaging and document crates.",
+  "category": "Productivity",
+  "author": "FerroUI",
+  "icon": "icon.svg",
+  "accent": "#F08F8F",
+  "launch": {
+    "url": "./",
+    "mode": "tab"
+  },
+  "screenshots": [
+    {
+      "url": "https://ferroui.com/Store/media/pdfstudio.png",
+      "alt": "The Pdf Studio home page with open, scan and quick actions"
+    }
+  ],
+  "videos": [],
+  "tags": [
+    "PDF",
+    "Scanning",
+    "Forms"
+  ],
+  "source": "https://github.com/wieslawsoltes/PdfStudio"
+}

@@ -243,10 +243,16 @@ try {
     ["Calculator", "calculator"],
     ["Ember", "Ember"],
     ["Solitaire", "Solitaire"],
+    ["To Do", "ToDo"],
+    ["Reader", "Reader"],
+    ["Windows Phone", "WindowsPhone"],
+    ["BricCraft", "https://wieslawsoltes.github.io/BricCraft/"],
+    ["Pdf Studio", "https://wieslawsoltes.github.io/PdfStudio/"],
+    ["netDxf Shadow Studio", "https://wieslawsoltes.github.io/netDxf/"],
   ]) {
     const a = document.createElement("a");
     a.textContent = `${name} ↗  `;
-    a.href = `https://ferroui.com/${path}/`;
+    a.href = path.startsWith("https://") ? path : `https://ferroui.com/${path}/`;
     links.append(a);
   }
   document.querySelector("#splash")?.append(links);

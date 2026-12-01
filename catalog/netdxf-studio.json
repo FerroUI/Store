@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "netdxf-studio",
+  "name": "netDxf Shadow Studio",
+  "summary": "Draft in the browser, with a real CAD core.",
+  "description": "Draw, annotate and manage layers and blocks in a CAD studio with a ribbon, docking panels and a vector canvas, on the Rust port of netDxf.",
+  "category": "Design",
+  "author": "FerroUI",
+  "icon": "favicon.svg",
+  "accent": "#9FB3C8",
+  "launch": {
+    "url": "./",
+    "mode": "tab"
+  },
+  "screenshots": [
+    {
+      "url": "https://ferroui.com/Store/media/netdxf-studio.png",
+      "alt": "netDxf Shadow Studio with the drafting ribbon, properties and a drawing"
+    }
+  ],
+  "videos": [],
+  "tags": [
+    "CAD",
+    "DXF",
+    "Drafting"
+  ],
+  "source": "https://github.com/wieslawsoltes/netDxf/tree/netstandard/rust"
+}
