@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "windowsphone",
+  "name": "Windows Phone",
+  "summary": "Live tiles, back on your screen.",
+  "description": "The Windows Phone 8.1 Update experience recreated in Rust: the Start screen with live tiles, apps, controls and navigation, all drawn by FerroUI.",
+  "category": "Productivity",
+  "author": "FerroUI",
+  "icon": "icon.svg",
+  "accent": "#6FC3F0",
+  "launch": {
+    "url": "./",
+    "mode": "embed"
+  },
+  "screenshots": [
+    {
+      "url": "https://ferroui.com/Store/media/windowsphone.png",
+      "alt": "The Start screen with live tiles for Phone, Messaging, People, Outlook and Photos"
+    }
+  ],
+  "videos": [],
+  "tags": [
+    "Phone",
+    "Live tiles",
+    "Metro"
+  ],
+  "source": "https://github.com/FerroUI/WindowsPhone"
+}

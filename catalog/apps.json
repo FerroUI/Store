@@ -18,5 +18,35 @@
     "id": "solitaire",
     "manifest": "https://ferroui.com/Solitaire/ferro-app.json",
     "fallback": "catalog/solitaire.json"
+  },
+  {
+    "id": "todo",
+    "manifest": "https://ferroui.com/ToDo/ferro-app.json",
+    "fallback": "catalog/todo.json"
+  },
+  {
+    "id": "reader",
+    "manifest": "https://ferroui.com/Reader/ferro-app.json",
+    "fallback": "catalog/reader.json"
+  },
+  {
+    "id": "windowsphone",
+    "manifest": "https://ferroui.com/WindowsPhone/ferro-app.json",
+    "fallback": "catalog/windowsphone.json"
+  },
+  {
+    "id": "briccraft",
+    "manifest": "https://wieslawsoltes.github.io/BricCraft/ferro-app.json",
+    "fallback": "catalog/briccraft.json"
+  },
+  {
+    "id": "pdfstudio",
+    "manifest": "https://wieslawsoltes.github.io/PdfStudio/ferro-app.json",
+    "fallback": "catalog/pdfstudio.json"
+  },
+  {
+    "id": "netdxf-studio",
+    "manifest": "https://wieslawsoltes.github.io/netDxf/ferro-app.json",
+    "fallback": "catalog/netdxf-studio.json"
   }
 ]

@@ -50,7 +50,7 @@ async function start(page, path = "/") {
   );
   await page.goto(path);
   await page.waitForFunction(() => globalThis.ferroStore?.uiState());
-  await expect.poll(async () => (await state(page)).apps).toBe(4);
+  await expect.poll(async () => (await state(page)).apps).toBe(10);
   await expect
     .poll(async () =>
       (await state(page)).buttons.some(
