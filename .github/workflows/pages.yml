@@ -28,14 +28,18 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/browser-tools
-          key: ferro-store-emsdk-6.0.10-rust-1.99-wasm-bindgen-0.2.129-${{ runner.os }}
+          key: ferro-store-browser-tools-${{ runner.os }}-${{ hashFiles('vendor/FerroUI/scripts/browser/setup.sh', 'vendor/FerroUI/Cargo.toml') }}
       - name: Set up Ferro browser toolchain
         run: vendor/FerroUI/scripts/browser/setup.sh ~/browser-tools
+      - name: The FerroUI blocks of Cargo.toml follow the submodule
+        run: python3 vendor/FerroUI/scripts/apps/sync-workspace.py --check .
       - uses: Swatinem/rust-cache@v2
       - name: Build native Ferro storefront and static catalog
         run: |
           source ~/browser-tools/env.sh
           npm run build
+      - name: Sizes of the module
+        run: node vendor/FerroUI/scripts/browser/module-sizes.mjs dist | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Install browser for end-to-end checks
         run: npx playwright install --with-deps chromium
       - name: Test the storefront
