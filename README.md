@@ -18,6 +18,8 @@ npm run preview
 
 Open http://127.0.0.1:4173. Build output is in `dist/`, with relative asset paths so project-path hosting works. This uses a single-threaded WebAssembly build: no cross-origin isolation headers or service-worker reload are required, and embedded apps can manage their own isolation when needed. An embedded app may still require a separate tab if its own security headers prevent framing.
 
+`npm run build` builds the site with FerroUI's `scripts/build-browser.sh` (`FERROUI_BROWSER_WORKSPACE`, FerroUI/docs/apps.md) and packages it with brotli for GitHub Pages, which compresses with gzip only: the module is `ferro_store.wasm.br`, decoded by the loader of the page while it downloads, and the Inter faces are files of the site. The theme is the WinUI theme with only the units the storefront uses (`build.rs`). After moving the submodule, run `python3 vendor/FerroUI/scripts/apps/sync-workspace.py` to copy FerroUI's dependencies and profiles into `Cargo.toml`.
+
 ## How listings stay current
 
 1. `catalog/apps.json` is the registry: stable app ID, public manifest URL, and starter manifest path.

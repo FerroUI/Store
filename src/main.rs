@@ -27,6 +27,10 @@ use serde::{Deserialize, Serialize};
 use std::{cell::RefCell, collections::HashMap, io::Cursor, rc::Rc};
 use wasm_bindgen::prelude::wasm_bindgen;
 
+// `compiled_markup`: the table of the units of the WinUI theme the build wrote (`build.rs`).
+ferroui_markup_xaml::include_compiled_xaml!();
+use compiled_markup::THEME_PARTS_FERROUI_THEMES_WINUI_WINUITHEME as THEME_PARTS;
+
 #[derive(Clone, Deserialize, Serialize, PartialEq)]
 #[serde(rename_all = "camelCase")]
 struct Media {
@@ -109,7 +113,7 @@ impl ApplicationImpl for App {
         Self::parent_initialize(this);
         this.set_name(Some("Ferro Store".into()));
         this.set_requested_theme_variant(Some(ThemeVariant::light()));
-        this.styles().add(WinUITheme::new().as_style());
+        this.styles().add(WinUITheme::with_parts(None, THEME_PARTS).as_style());
     }
     fn on_framework_initialization_completed(this: &Self) {
         if let Some(lifetime) = this
