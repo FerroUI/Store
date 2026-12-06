@@ -22,6 +22,7 @@ use ferroui_controls::{
     StackPanel, TextBlock, TextBox, WrapPanel,
 };
 use ferroui_fonts_inter::AppBuilderExtension;
+use ferroui_progpu::ProGpuApplicationExtensions;
 use ferroui_themes_winui::WinUITheme;
 use serde::{Deserialize, Serialize};
 use std::{cell::RefCell, collections::HashMap, io::Cursor, rc::Rc};
@@ -1129,6 +1130,7 @@ pub fn run_main(catalog: &str, width: f64) {
         s.width = width;
         s.category = "All apps".into();
     });
+    ferroui_browser::register_progpu_renderer(|builder| builder.use_progpu());
     AppBuilder::configure::<App>()
         .with_inter_font()
         .with(Rc::new(FontManagerOptions {
