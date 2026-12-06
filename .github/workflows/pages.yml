@@ -17,7 +17,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          submodules: recursive
+          submodules: true
+      - name: Initialize nested ProGPU submodule
+        run: git -C vendor/FerroUI submodule update --init third_party/ProGPU
+      - name: Install native build tools and Vulkan SwiftShader drivers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends cmake ninja-build libvulkan1 mesa-vulkan-drivers
       - uses: actions/setup-node@v4
         with:
           node-version: 24
