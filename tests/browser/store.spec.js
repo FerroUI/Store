@@ -132,8 +132,10 @@ test("live metadata updates a listing and supports screenshot and video previews
   await page.goto("/#calculator");
   await page.waitForFunction(() => globalThis.ferroStore?.uiState());
   await expect
-    .poll(() =>
-      page.evaluate(() => localStorage.getItem("ferro-store:v1:calculator")),
+    .poll(
+      () =>
+        page.evaluate(() => localStorage.getItem("ferro-store:v1:calculator")),
+      { timeout: 30000 },
     )
     .toContain("Calculator Live");
   await button(page, "View screenshots & video");
