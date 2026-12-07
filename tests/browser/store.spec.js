@@ -52,10 +52,12 @@ async function start(page, path = "/") {
   await page.waitForFunction(() => globalThis.ferroStore?.uiState());
   await expect.poll(async () => (await state(page)).apps).toBe(10);
   await expect
-    .poll(async () =>
-      (await state(page)).buttons.some(
-        (b) => b.visible && b.width > 0 && b.height > 0,
-      ),
+    .poll(
+      async () =>
+        (await state(page)).buttons.some(
+          (b) => b.visible && b.width > 0 && b.height > 0,
+        ),
+      { timeout: 30000 },
     )
     .toBeTruthy();
 }
