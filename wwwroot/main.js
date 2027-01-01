@@ -246,7 +246,7 @@ try {
     ["To Do", "ToDo"],
     ["Reader", "Reader"],
     ["Windows Phone", "WindowsPhone"],
-    ["BricCraft", "https://wieslawsoltes.github.io/BricCraft/"],
+    ["BricCraft", "BricCraft"],
     ["Pdf Studio", "PdfStudio"],
     ["netDxf Shadow Studio", "https://wieslawsoltes.github.io/netDxf/"],
   ]) {
