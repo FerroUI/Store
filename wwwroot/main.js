@@ -247,7 +247,7 @@ try {
     ["Reader", "Reader"],
     ["Windows Phone", "WindowsPhone"],
     ["BricCraft", "https://wieslawsoltes.github.io/BricCraft/"],
-    ["Pdf Studio", "https://wieslawsoltes.github.io/PdfStudio/"],
+    ["Pdf Studio", "PdfStudio"],
     ["netDxf Shadow Studio", "https://wieslawsoltes.github.io/netDxf/"],
   ]) {
     const a = document.createElement("a");

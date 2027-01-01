@@ -41,7 +41,7 @@
   },
   {
     "id": "pdfstudio",
-    "manifest": "https://wieslawsoltes.github.io/PdfStudio/ferro-app.json",
+    "manifest": "https://ferroui.com/PdfStudio/ferro-app.json",
     "fallback": "catalog/pdfstudio.json"
   },
   {
